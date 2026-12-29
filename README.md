@@ -1,7 +1,25 @@
-# Psicología para leer con el scroll
+# Guías de Psicología Udelar
 
-Índice de guías de estudio interactivas de psicología: materias de la Facultad de Psicología (Udelar), por semestre, y guías hechas por gusto.
+Este repo es el índice de las guías de estudio interactivas de psicología. Cada guía tiene su propio repo y su propio sitio.
 
 **Ver online:** https://pasquinell.github.io/guias-psicologia/
 
-Material no oficial, hecho por un estudiante. Puede tener errores y no reemplaza los textos ni las clases.
+## Guías indexadas
+
+**Facultad de Psicología (Udelar), 4.º semestre**
+
+- [Clínica I: Fundamentos psicoanalíticos](https://pasquinell.github.io/clinica1_fund_PsA/) · repo [`clinica1_fund_PsA`](https://github.com/Pasquinell/clinica1_fund_PsA)
+- [Herramientas de la Psicología Clínica](https://pasquinell.github.io/herramientas-clinicas/) · repo [`herramientas-clinicas`](https://github.com/Pasquinell/herramientas-clinicas)
+- [Psicología y Salud](https://pasquinell.github.io/psico-y-salud/) · repo [`psico-y-salud`](https://github.com/Pasquinell/psico-y-salud)
+- [Articulación de saberes IV](https://pasquinell.github.io/arti4/) · repo [`arti4`](https://github.com/Pasquinell/arti4)
+
+**Por gusto, fuera de la carrera**
+
+- [Las psicoterapias, teoría por teoría](https://pasquinell.github.io/guia-completa-psicoterapias/) · repo [`guia-completa-psicoterapias`](https://github.com/Pasquinell/guia-completa-psicoterapias)
+- [Aprender a cambiar: historia y práctica de la TCC](https://pasquinell.github.io/tcc_terapia/) · repo [`tcc_terapia`](https://github.com/Pasquinell/tcc_terapia)
+
+Toda guía nueva se agrega acá. Los pasos están en [`CLAUDE.md`](CLAUDE.md).
+
+## Aviso
+
+No es material oficial. Lo hizo un estudiante por su cuenta y ningún docente lo revisó. Puede tener errores y no reemplaza la lectura de los textos ni las clases.
