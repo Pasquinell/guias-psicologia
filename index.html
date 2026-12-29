@@ -13,7 +13,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2318222d'/%3E%3Cpath d='M29 21H16C6 21 5 9 12 8s9 11 2 11S9 11 17 12' stroke='%23ff8a66' stroke-width='2.6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231f1b16'/%3E%3Cpath d='M29 21H16C6 21 5 9 12 8s9 11 2 11S9 11 17 12' stroke='%23ff8a66' stroke-width='2.6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
 <script>
 (function(){var r=document.documentElement,t=null;
 r.classList.add('js');r.style.setProperty('--vh',innerHeight/100+'px');
@@ -25,9 +25,9 @@ r.dataset.theme=t;})();
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400..500&display=swap" rel="stylesheet">
 <style>
-:root{--paper:#edf1f0;--card:#fbfcfc;--ink:#18222d;--ink2:#51606b;--line:#cbd4d4;--hilo:#c8452a;
+:root{--paper:#f5f0e6;--card:#fffdf8;--ink:#1f1b16;--ink2:#5b5248;--line:#d6cbb6;--hilo:#c8452a;
   --display:"Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",sans-serif;--serif:"Literata",Georgia,"Times New Roman",serif;color-scheme:light}
-:root[data-theme="dark"]{--paper:#11181f;--card:#1a232c;--ink:#e8edef;--ink2:#a4b1ba;--line:#33404b;--hilo:#ff8a66;color-scheme:dark}
+:root[data-theme="dark"]{--paper:#17140f;--card:#221e18;--ink:#ece4d6;--ink2:#b3a894;--line:#3d362c;--hilo:#ff8a66;color-scheme:dark}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:24px}
 body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.6 var(--serif);-webkit-font-smoothing:antialiased}
@@ -43,7 +43,11 @@ html:not(.js) .tema{display:none}
 .hero{position:relative;padding:calc(var(--vh,1vh)*10) 0 calc(var(--vh,1vh)*7);overflow:hidden}
 .hero h1{font-size:clamp(2.5rem,6.2vw,4.7rem)}
 .hero .baj{max-width:60ch;margin-top:18px;font-size:1.12rem;color:var(--ink2)}
-.ovillo{display:block;width:100%;height:auto;margin:26px 0 28px;overflow:visible}
+.tapa{display:grid;grid-template-columns:1fr minmax(0,350px);gap:56px;align-items:center;margin-bottom:36px}
+.cuadro{margin:0}
+.cuadro img{display:block;width:100%;height:auto;border-radius:14px}
+.cuadro figcaption{margin-top:10px;font-size:.82rem;line-height:1.45;color:var(--ink2)}
+.ovillo{display:block;width:100%;height:auto;margin:26px 0 0;overflow:visible}
 .ovillo path{fill:none;stroke:var(--hilo);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
 .aviso{max-width:78ch;margin-top:20px;padding-left:16px;border-left:3px solid var(--hilo);font-size:.95rem;line-height:1.55;color:var(--ink2)}
 .aviso strong{color:var(--ink)}
@@ -106,12 +110,17 @@ footer{margin-top:60px;padding:36px 0 56px;border-top:1px solid var(--line);colo
 footer p{max-width:66ch}
 @media (max-width:900px){
   .wrap{padding:0 20px}.tema{right:20px}
-  .hero{padding-top:104px}
+  .hero{padding-top:88px}
+  .tapa{grid-template-columns:1fr 250px;gap:32px;margin-bottom:28px}
   .curso,.grupo{grid-template-columns:1fr}
   .indice h2{padding:18px 20px}.rot{padding:20px 20px 4px}.grupo ul{border-left:0;padding:8px 8px 12px}.grupo li a{padding:12px}
   .curso:nth-of-type(even) .fig{order:0}
   .fig{padding:22px}.fig svg{max-width:360px}
   .txt{padding:28px 24px 32px}
+}
+@media (max-width:700px){
+  .tapa{grid-template-columns:1fr;gap:26px}
+  .cuadro img{aspect-ratio:16/9;object-fit:cover;object-position:50% 27%}
 }
 @media (max-width:600px){.grupo ul{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .draw,.js .pop{transition:none;stroke-dashoffset:0;opacity:1}}
@@ -120,10 +129,15 @@ footer p{max-width:66ch}
 <body>
 <button class="tema" type="button">Cambiar a oscuro</button>
 <header class="hero"><div class="wrap">
+  <div class="tapa"><div>
   <h1>Guías de Psicología Udelar</h1>
   <p class="baj">Guías de estudio con diagramas que se arman a medida que leés: las materias de la facultad, ordenadas por semestre, y otras hechas por gusto.</p>
   <p class="aviso"><strong>Este no es material oficial.</strong> Lo hizo un estudiante por su cuenta, sin relación con la Udelar ni con los equipos docentes, y ningún docente lo revisó. Puede tener errores. No reemplaza la lectura de los textos ni las clases: ante cualquier duda, valen la bibliografía y tus docentes.</p>
   <svg class="ovillo ver" viewBox="0 0 1100 170" aria-hidden="true"><path class="draw" pathLength="1" d="M220 137Q216 150 209 154Q202 158 190.5 158Q179 158 165 154.5Q151 151 135 144.5Q119 138 103.5 129Q88 120 74 109Q60 98 49 86.5Q38 75 31 64Q24 53 21.5 44Q19 35 21.5 28.5Q24 22 30.5 18.5Q37 15 47 15Q57 15 69.5 18Q82 21 95 27.5Q108 34 121.5 42.5Q135 51 147 61Q159 71 169 81Q179 91 186.5 100.5Q194 110 198 118Q202 126 203 131.5Q204 137 202 140Q200 143 195.5 143Q191 143 184.5 140.5Q178 138 170 133Q162 128 153 121Q144 114 135 106.5Q126 99 117 91Q108 83 100 75Q92 67 85 60.5Q78 54 73 49Q68 44 64 41Q60 38 57.5 37.5Q55 37 55 38.5Q55 40 56 43.5Q57 47 60 52.5Q63 58 67 64.5Q71 71 76.5 78Q82 85 88.5 92.5Q95 100 102.5 106.5Q110 113 117.5 118.5Q125 124 133 127.5Q141 131 148.5 133Q156 135 162.5 134.5Q169 134 175 131Q181 128 185 122.5Q189 117 191.5 110.5Q194 104 194.5 95.5Q195 87 193 78.5Q191 70 186 61.5Q181 53 174.5 46Q168 39 159 34Q150 29 139 26Q128 23 116.5 23.5Q105 24 93.5 27Q82 30 71 36Q60 42 51 50.5Q42 59 36 69Q30 79 27 90Q24 101 25 111Q26 121 31.5 129.5Q37 138 46 144.5Q55 151 67.5 154.5Q80 158 94.5 157.5Q109 157 124.5 153.5Q140 150 154.5 143Q169 136 181.5 126.5Q194 117 203 106Q212 95 216.5 83.5Q221 72 221 61Q221 50 215.5 41Q210 32 200 26Q190 20 177 16.5Q164 13 148.5 13.5Q133 14 117.5 18Q102 22 88 28.5Q74 35 62.5 44Q51 53 43.5 63Q36 73 32.5 83.5Q29 94 30.5 103.5Q32 113 37.5 121Q43 129 51.5 134Q60 139 71 142Q82 145 94.5 144.5Q107 144 119 141Q131 138 142 132.5Q153 127 162 120Q171 113 177.5 105Q184 97 187.5 88.5Q191 80 191 72.5Q191 65 189 58.5Q187 52 182 47Q177 42 170.5 39.5Q164 37 156.5 37Q149 37 140.5 38.5Q132 40 123 44Q114 48 106 53.5Q98 59 90.5 66Q83 73 77 80Q71 87 66.5 94Q62 101 59 107.5Q56 114 55 119.5Q54 125 55 128Q56 131 58.5 132.5Q61 134 65.5 133Q70 132 75.5 129Q81 126 88 120.5Q95 115 103 108Q111 101 119.5 93Q128 85 137 76.5Q146 68 154 60Q162 52 170 45Q178 38 184 33.5Q190 29 195 26.5Q200 24 202.5 25Q205 26 205.5 29.5Q206 33 204 39Q202 45 197.5 53.5Q193 62 186 72Q179 82 170 92.5Q161 103 150 113Q139 123 127 131.5Q115 140 103 146Q91 152 79.5 154.5Q68 157 57.5 156.5Q47 156 39 152Q31 148 26 140.5Q21 133 19.5 123.5Q18 114 20 102.5Q22 91 28 79.5Q34 68 43.5 57.5Q53 47 65 38.5Q77 30 91 24Q105 18 119.5 15Q134 12 148 13Q162 14 173.5 18.5Q185 23 194 30Q203 37 208 46Q213 55 213.5 65.5Q214 76 210.5 86.5Q207 97 199 106.5Q191 116 180.5 124Q170 132 157 137Q144 142 130.5 144Q117 146 104 145.5Q91 145 80 141.5Q69 138 61 132Q53 126 49 118.5Q45 111 44.5 103L44 95C39 11 230 150 300 120S410 40 470 70S560 118 640 98S760 85 860 85H1100"/></svg>
+  </div>
+  <figure class="cuadro"><img src="img/senecio.jpg" width="800" height="872" alt="Pintura de Paul Klee: una cara redonda armada con planos geométricos de color naranja, rosa, amarillo y blanco, con ojos rojos">
+    <figcaption>Paul Klee, <i>Senecio</i>, 1922. Kunstmuseum Basel. Dominio público, vía <a href="https://commons.wikimedia.org/wiki/File:Paul_Klee,_1922,_Senecio,_oil_on_gauze,_40.3_%C3%97_37.4_cm,_Kunstmuseum_Basel.jpg">Wikimedia Commons</a>.</figcaption></figure>
+  </div>
   <nav class="indice" aria-labelledby="indice-t">
     <h2 id="indice-t">Índice</h2>
     <!-- GRUPO: uno por semestre, el más nuevo arriba. "Por gusto" queda siempre último -->

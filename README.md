@@ -20,6 +20,10 @@ Este repo es el índice de las guías de estudio interactivas de psicología. Ca
 
 Toda guía nueva se agrega acá. Los pasos están en [`CLAUDE.md`](CLAUDE.md).
 
+## Imagen
+
+`img/senecio.jpg`: Paul Klee, *Senecio* (1922), Kunstmuseum Basel. Dominio público, vía [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Paul_Klee,_1922,_Senecio,_oil_on_gauze,_40.3_%C3%97_37.4_cm,_Kunstmuseum_Basel.jpg).
+
 ## Aviso
 
 No es material oficial. Lo hizo un estudiante por su cuenta y ningún docente lo revisó. Puede tener errores y no reemplaza la lectura de los textos ni las clases.
