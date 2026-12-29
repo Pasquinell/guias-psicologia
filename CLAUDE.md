@@ -13,8 +13,8 @@ Every new site must be added here. It is not finished until it is.
 
 ## Add a site
 
-1. Copy an `<article class="curso k-…">` inside its block. Change the `id`, texts, `aria-label` and URL (absolute, exact case of the repo name).
-2. Add its color as a `.k-name{--cl:…;--cd:…}` class: `--cl` for light mode, `--cd` for dark mode. Take it from the site's own palette. It must contrast with the card, because it is used for text and for the button.
+1. Copy an `<article class="curso k-…">` inside the `<div class="fila">` of its block (two cards per row on desktop). Change the `id`, texts, `aria-label` and URL (absolute, exact case of the repo name).
+2. Add its color as a `.k-name{--cl:…;--cd:…;--fl:…;--fd:…}` class: `--cl` for light mode, `--cd` for dark mode. `--fl` and `--fd` are the diagram background, light and dark, in a warm tone from the painting *Senecio* (terracotta, old pink, ochre, cream, plum). Take it from the site's own palette. It must contrast with the card, because it is used for text and for the button.
 3. Draw its diagram: an SVG with `class="ver"` and `viewBox="0 0 360 250"`. Strokes are `class="draw"` with `pathLength="1"`; points and text are `class="pop"`; `--i` sets the order. Do not use `vector-effect:non-scaling-stroke`: it cuts the strokes when the SVG is scaled up.
 4. Add an `<li>` to its group in the box at the top (`nav.indice`): short name, one-line description, direct link to the site.
 5. For a new semester, copy the whole `<div class="semestre">` above the previous one, and add a `<section class="grupo">` for it at the top of `nav.indice`. "Por gusto" stays last.
