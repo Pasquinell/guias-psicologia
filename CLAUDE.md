@@ -35,7 +35,8 @@ Every new site must be added here. It is not finished until it is.
 ## Rules
 
 - Keep the unofficial-material notice (`.aviso`) under the title. There is no feedback form.
-- Background and ink colors are the ones of `clinica1_fund_PsA`, light and dark.
+- Background, ink colors and typefaces are the ones of `clinica1_fund_PsA` (Fraunces, Source Serif 4, IBM Plex Sans).
+- `.tema` (theme button) needs its `z-index`: without it `.hero` covers it and takes the clicks. Test it with a real click, not only by emulating the color scheme.
 - Images must be public domain or freely licensed, with visible credit on the page and in `README.md`.
 - Say only what the site really contains. Check it in its `index.html` and README. No invented numbers.
 - Never use raw `vh`. Use `calc(var(--vh,1vh)*N)`.

@@ -23,25 +23,25 @@ r.dataset.theme=t;})();
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400..500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Source+Serif+4:ital,opsz,wght@0,8..60,300..700;1,8..60,300..700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{--paper:#f5f0e6;--card:#fffdf8;--ink:#1f1b16;--ink2:#5b5248;--line:#d6cbb6;--hilo:#c8452a;
-  --display:"Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",sans-serif;--serif:"Literata",Georgia,"Times New Roman",serif;color-scheme:light}
+  --display:"Fraunces",Georgia,serif;--serif:"Source Serif 4",Georgia,"Times New Roman",serif;--sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:light}
 :root[data-theme="dark"]{--paper:#17140f;--card:#221e18;--ink:#ece4d6;--ink2:#b3a894;--line:#3d362c;--hilo:#ff8a66;color-scheme:dark}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:24px}
 body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.6 var(--serif);-webkit-font-smoothing:antialiased}
 h1,h2,h3,p,ul{margin:0}
-h1,h2,h3{font-family:var(--display);font-weight:600;line-height:1.08;letter-spacing:-.02em;text-wrap:balance}
+h1,h2,h3{font-family:var(--display);font-weight:500;line-height:1.1;letter-spacing:-.01em;text-wrap:balance}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--hilo);outline-offset:4px;border-radius:4px}
 .wrap{max-width:1160px;margin:0 auto;padding:0 28px}
-.tema{position:absolute;top:20px;right:28px;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:22px;background:var(--card);color:var(--ink);font:500 15px var(--display);cursor:pointer}
+.tema{position:absolute;z-index:5;top:16px;right:28px;min-height:32px;padding:0 12px;border:1px solid var(--line);border-radius:16px;background:var(--card);color:var(--ink);font:500 13px var(--sans);cursor:pointer}
 html:not(.js) .tema{display:none}
 
 /* Portada: el ovillo que se desarma */
 .hero{position:relative;padding:calc(var(--vh,1vh)*10) 0 calc(var(--vh,1vh)*7);overflow:hidden}
-.hero h1{font-size:clamp(2.5rem,6.2vw,4.7rem)}
+.hero h1{font-size:clamp(2.6rem,6.4vw,4.9rem);font-weight:400;font-variation-settings:"SOFT" 50}
 .hero .baj{max-width:60ch;margin-top:18px;font-size:1.12rem;color:var(--ink2)}
 .tapa{display:grid;grid-template-columns:1fr minmax(0,350px);gap:56px;align-items:center;margin-bottom:36px}
 .cuadro{margin:0}
@@ -49,7 +49,7 @@ html:not(.js) .tema{display:none}
 .cuadro figcaption{margin-top:10px;font-size:.82rem;line-height:1.45;color:var(--ink2)}
 .ovillo{display:block;width:100%;height:auto;margin:26px 0 0;overflow:visible}
 .ovillo path{fill:none;stroke:var(--hilo);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
-.aviso{max-width:78ch;margin-top:20px;padding-left:16px;border-left:3px solid var(--hilo);font-size:.95rem;line-height:1.55;color:var(--ink2)}
+.aviso{max-width:78ch;margin-top:20px;padding-left:16px;border-left:3px solid var(--hilo);font-size:.82rem;line-height:1.5;color:var(--ink2)}
 .aviso strong{color:var(--ink)}
 
 /* Índice: una caja, una fila por semestre */
@@ -59,10 +59,10 @@ html:not(.js) .tema{display:none}
 .rot{padding:24px 20px 24px 28px}
 .rot h3{font-size:1.15rem}
 .rot p{margin-top:4px;font-size:.92rem;color:var(--ink2)}
-.rot a{display:inline-block;margin-top:8px;padding:4px 0;font:500 .88rem/1.4 var(--display);color:var(--ink2);text-underline-offset:4px}
+.rot a{display:inline-block;margin-top:8px;padding:4px 0;font:500 .88rem/1.4 var(--sans);color:var(--ink2);text-underline-offset:4px}
 .rot a:hover{color:var(--ink)}
 .grupo ul{list-style:none;padding:12px;display:grid;grid-template-columns:1fr 1fr;gap:4px;border-left:1px solid var(--line)}
-.grupo li a{display:flex;align-items:center;gap:14px;height:100%;min-height:68px;padding:12px 16px;border-radius:12px;text-decoration:none;font-family:var(--display);transition:background .2s}
+.grupo li a{display:flex;align-items:center;gap:14px;height:100%;min-height:68px;padding:12px 16px;border-radius:12px;text-decoration:none;font-family:var(--sans);transition:background .2s}
 .grupo li a::before{content:"";flex:none;align-self:stretch;width:5px;border-radius:3px;background:var(--c)}
 .grupo li a::after{content:"→";margin-left:auto;font-size:1.2rem;color:var(--c);transition:transform .2s}
 .grupo li a:hover{background:var(--paper);background:color-mix(in srgb,var(--c) 12%,var(--card))}
@@ -88,19 +88,19 @@ html:not(.js) .tema{display:none}
 .fig{display:grid;place-items:center;padding:28px;background:var(--paper);background:color-mix(in srgb,var(--c) 13%,var(--card))}
 .fig svg{display:block;width:100%;max-width:440px;height:auto}
 .txt{padding:44px 42px;align-self:center}
-.txt h4{margin:0;font:600 clamp(1.6rem,3vw,2.15rem)/1.12 var(--display);letter-spacing:-.02em;text-wrap:balance}
+.txt h4{margin:0;font:500 clamp(1.6rem,3vw,2.15rem)/1.15 var(--display);letter-spacing:-.01em;text-wrap:balance}
 .txt .sub{margin-top:8px;font-style:italic;color:var(--c)}
 .txt .que{margin-top:16px}
 .txt ul{margin-top:14px;padding-left:1.1em;color:var(--ink2);font-size:.96rem}
 .txt li{margin:.3em 0}.txt li::marker{color:var(--c)}
-.ir{display:inline-flex;align-items:center;min-height:46px;margin-top:22px;padding:0 22px;border-radius:23px;background:var(--c);color:var(--card);font:600 1rem var(--display);text-decoration:none}
+.ir{display:inline-flex;align-items:center;min-height:46px;margin-top:22px;padding:0 22px;border-radius:23px;background:var(--c);color:var(--card);font:600 1rem var(--sans);text-decoration:none}
 .ir::after{content:"";position:absolute;inset:0;border-radius:20px}
 
 /* Diagramas */
 .l{fill:none;stroke:var(--c);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
 .g{stroke:var(--ink2);stroke-width:1.8}
 .f{fill:var(--c)}
-.t{fill:var(--ink);font:600 14px var(--display);text-anchor:middle}
+.t{fill:var(--ink);font:600 14px var(--sans);text-anchor:middle}
 .js .draw{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.3s ease-in-out;transition-delay:calc(var(--i,0)*.16s)}
 .js .pop{opacity:0;transition:opacity .5s;transition-delay:calc(var(--i,0)*.16s)}
 .js .on .draw{stroke-dashoffset:0}.js .on .pop{opacity:1}
@@ -127,7 +127,7 @@ footer p{max-width:66ch}
 </style>
 </head>
 <body>
-<button class="tema" type="button">Cambiar a oscuro</button>
+<button class="tema" type="button">Modo oscuro</button>
 <header class="hero"><div class="wrap">
   <div class="tapa"><div>
   <h1>Guías de Psicología Udelar</h1>
@@ -277,7 +277,7 @@ footer p{max-width:66ch}
 <script>
 (function(){
 var r=document.documentElement,b=document.querySelector('.tema'),w=innerWidth;
-function rot(){b.textContent=r.dataset.theme==='dark'?'Cambiar a claro':'Cambiar a oscuro'}
+function rot(){b.textContent=r.dataset.theme==='dark'?'Modo claro':'Modo oscuro'}
 rot();
 b.addEventListener('click',function(){r.dataset.theme=r.dataset.theme==='dark'?'light':'dark';rot();try{localStorage.setItem('theme',r.dataset.theme)}catch(e){}});
 addEventListener('resize',function(){if(innerWidth!==w){w=innerWidth;r.style.setProperty('--vh',innerHeight/100+'px')}});
