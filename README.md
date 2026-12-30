@@ -25,7 +25,7 @@ Pendiente.
 
 **Formación complementaria, fuera de la carrera**
 
-- [Las psicoterapias, teoría por teoría](https://pasquinell.github.io/guia-completa-psicoterapias/) · repo [`guia-completa-psicoterapias`](https://github.com/Pasquinell/guia-completa-psicoterapias)
+- [Las psicoterapias, enfoque por enfoque](https://pasquinell.github.io/guia-completa-psicoterapias/) · repo [`guia-completa-psicoterapias`](https://github.com/Pasquinell/guia-completa-psicoterapias)
 - [Aprender a cambiar: historia y práctica de la TCC](https://pasquinell.github.io/tcc_terapia/) · repo [`tcc_terapia`](https://github.com/Pasquinell/tcc_terapia)
 
 Toda guía nueva se agrega acá. Los pasos están en [`CLAUDE.md`](CLAUDE.md).
