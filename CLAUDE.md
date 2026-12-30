@@ -27,6 +27,7 @@ Every new site must be added here. It is not finished until it is.
 |---|---|
 | `clinica2-teorias-y-tecnicas-de-las-intervenciones` | 5th semester |
 | `psicopatologia-clinica-de-adultos` | 5th semester |
+| `psicopatologia-clinica-de-infancia-y-adolescencia` | 5th semester |
 | `clinica1_fund_PsA` | 4th semester |
 | `herramientas-clinicas` | 4th semester |
 | `psico-y-salud` | 4th semester |
