@@ -6,34 +6,34 @@ Everything is in `index.html` (HTML, CSS and JS inline, no build). `og.png` is t
 
 ## Order
 
-1. **Facultad:** courses of the Facultad de Psicología (Udelar), one block per semester, newest semester first.
-2. **Por gusto:** sites that belong to no course, from general to specific.
+1. **Facultad:** courses of the Facultad de Psicología (Udelar), one block per semester, earliest semester first (4th, 5th, 6th…). A semester without sites yet shows a "Pendiente" sign.
+2. **Formación complementaria** (called "Por gusto" until December 2026): sites that belong to no course, from general to specific.
 
 Every new site must be added here. It is not finished until it is.
 
 ## Add a site
 
-1. Copy an `<article class="curso k-…">` inside the `<div class="fila">` of its block (two cards per row on desktop). Change the `id`, texts, `aria-label` and URL (absolute, exact case of the repo name).
+1. Copy an `<article class="curso k-…">` inside the `<div class="fila">` of its block (two cards per row on desktop; an odd last card takes the full width by CSS). Change the `id`, texts, `aria-label` and URL (absolute, exact case of the repo name).
 2. Add its color as a `.k-name{--cl:…;--cd:…;--fl:…;--fd:…}` class: `--cl` for light mode, `--cd` for dark mode. `--fl` and `--fd` are the diagram background, light and dark, in a warm tone from the painting *Senecio* (terracotta, old pink, ochre, cream, plum). Take it from the site's own palette. It must contrast with the card, because it is used for text and for the button.
 3. Draw its diagram: an SVG with `class="ver"` and `viewBox="0 0 360 250"`. Strokes are `class="draw"` with `pathLength="1"`; points and text are `class="pop"`; `--i` sets the order. Do not use `vector-effect:non-scaling-stroke`: it cuts the strokes when the SVG is scaled up.
 4. Add an `<li>` to its group in the box at the top (`nav.indice`): short name, one-line description, direct link to the site.
-5. For a new semester, copy the whole `<div class="semestre">` above the previous one, and add a `<section class="grupo">` for it at the top of `nav.indice`. "Por gusto" stays last.
-6. Add the site to the table below and to `README.md`.
+5. For a new semester, copy the whole `<div class="semestre">` after the previous one, and add a `<section class="grupo">` for it after the previous one in `nav.indice`. "Formación complementaria" stays last. The 6th semester already has both, with a "Pendiente" sign (`.pend`): replace the sign with a `.fila` and a `<ul>` when its first site arrives.
+6. Add the site to the table below and to `README.md`. If the text of the cover changes, regenerate `og.png`: it is a screenshot of it.
 7. In the new site's repo, say in its `README.md` and `CLAUDE.md` that this repo indexes it.
 
 ## Indexed repos
 
 | Repo | Group |
 |---|---|
-| `clinica2-teorias-y-tecnicas-de-las-intervenciones` | 5th semester |
-| `psicopatologia-clinica-de-adultos` | 5th semester |
-| `psicopatologia-clinica-de-infancia-y-adolescencia` | 5th semester |
 | `clinica1_fund_PsA` | 4th semester |
 | `herramientas-clinicas` | 4th semester |
 | `psico-y-salud` | 4th semester |
 | `arti4` | 4th semester |
-| `guia-completa-psicoterapias` | Por gusto |
-| `tcc_terapia` | Por gusto |
+| `clinica2-teorias-y-tecnicas-de-las-intervenciones` | 5th semester |
+| `psicopatologia-clinica-de-adultos` | 5th semester |
+| `psicopatologia-clinica-de-infancia-y-adolescencia` | 5th semester |
+| `guia-completa-psicoterapias` | Formación complementaria |
+| `tcc_terapia` | Formación complementaria |
 
 ## Rules
 

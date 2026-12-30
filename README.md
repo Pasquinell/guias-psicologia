@@ -6,12 +6,6 @@ Este repo es el índice de las guías de estudio interactivas de psicología. Ca
 
 ## Guías indexadas
 
-**Facultad de Psicología (Udelar), 5.º semestre**
-
-- [Clínica II: Teorías y técnicas de las intervenciones](https://pasquinell.github.io/clinica2-teorias-y-tecnicas-de-las-intervenciones/) · repo [`clinica2-teorias-y-tecnicas-de-las-intervenciones`](https://github.com/Pasquinell/clinica2-teorias-y-tecnicas-de-las-intervenciones)
-- [Psicopatología clínica de adultos](https://pasquinell.github.io/psicopatologia-clinica-de-adultos/) · repo [`psicopatologia-clinica-de-adultos`](https://github.com/Pasquinell/psicopatologia-clinica-de-adultos)
-- [Psicopatología clínica de infancia y adolescencia](https://pasquinell.github.io/psicopatologia-clinica-de-infancia-y-adolescencia/) · repo [`psicopatologia-clinica-de-infancia-y-adolescencia`](https://github.com/Pasquinell/psicopatologia-clinica-de-infancia-y-adolescencia)
-
 **Facultad de Psicología (Udelar), 4.º semestre**
 
 - [Clínica I: Fundamentos psicoanalíticos](https://pasquinell.github.io/clinica1_fund_PsA/) · repo [`clinica1_fund_PsA`](https://github.com/Pasquinell/clinica1_fund_PsA)
@@ -19,7 +13,17 @@ Este repo es el índice de las guías de estudio interactivas de psicología. Ca
 - [Psicología y Salud](https://pasquinell.github.io/psico-y-salud/) · repo [`psico-y-salud`](https://github.com/Pasquinell/psico-y-salud)
 - [Articulación de saberes IV](https://pasquinell.github.io/arti4/) · repo [`arti4`](https://github.com/Pasquinell/arti4)
 
-**Por gusto, fuera de la carrera**
+**Facultad de Psicología (Udelar), 5.º semestre**
+
+- [Clínica II: Teorías y técnicas de las intervenciones](https://pasquinell.github.io/clinica2-teorias-y-tecnicas-de-las-intervenciones/) · repo [`clinica2-teorias-y-tecnicas-de-las-intervenciones`](https://github.com/Pasquinell/clinica2-teorias-y-tecnicas-de-las-intervenciones)
+- [Psicopatología clínica de adultos](https://pasquinell.github.io/psicopatologia-clinica-de-adultos/) · repo [`psicopatologia-clinica-de-adultos`](https://github.com/Pasquinell/psicopatologia-clinica-de-adultos)
+- [Psicopatología clínica de infancia y adolescencia](https://pasquinell.github.io/psicopatologia-clinica-de-infancia-y-adolescencia/) · repo [`psicopatologia-clinica-de-infancia-y-adolescencia`](https://github.com/Pasquinell/psicopatologia-clinica-de-infancia-y-adolescencia)
+
+**Facultad de Psicología (Udelar), 6.º semestre**
+
+Pendiente.
+
+**Formación complementaria, fuera de la carrera**
 
 - [Las psicoterapias, teoría por teoría](https://pasquinell.github.io/guia-completa-psicoterapias/) · repo [`guia-completa-psicoterapias`](https://github.com/Pasquinell/guia-completa-psicoterapias)
 - [Aprender a cambiar: historia y práctica de la TCC](https://pasquinell.github.io/tcc_terapia/) · repo [`tcc_terapia`](https://github.com/Pasquinell/tcc_terapia)

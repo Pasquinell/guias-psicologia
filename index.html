@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Guías de Psicología Udelar</title>
-<meta name="description" content="Índice de guías de estudio no oficiales de psicología: materias de la Facultad de Psicología (Udelar) por semestre y guías hechas por gusto.">
+<meta name="description" content="Índice de guías de estudio no oficiales de psicología: materias de la Facultad de Psicología (Udelar) por semestre y guías de formación complementaria.">
 <meta property="og:title" content="Guías de Psicología Udelar">
-<meta property="og:description" content="Guías de estudio no oficiales con diagramas que se arman al leer: materias de facultad, por semestre, y otras hechas por gusto.">
+<meta property="og:description" content="Guías de estudio no oficiales con diagramas que se arman al leer: materias de facultad, por semestre, y formación complementaria.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://pasquinell.github.io/guias-psicologia/">
 <meta property="og:image" content="https://pasquinell.github.io/guias-psicologia/og.png">
@@ -103,6 +103,12 @@ html:not(.js) .tema{display:none}
 .ir{display:inline-flex;align-items:center;min-height:44px;margin-top:auto;padding:0 20px;border-radius:22px;background:var(--c);color:var(--card);font:600 1rem var(--sans);text-decoration:none}
 .ir::after{content:"";position:absolute;inset:0;border-radius:20px}
 
+/* Semestre sin guías todavía */
+.pend{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;color:var(--ink2)}
+.grupo .pend{padding:20px 28px;border-left:1px solid var(--line)}
+.caja{margin:24px 0;padding:28px 30px;border:2px dashed var(--line);border-radius:20px}
+.cartel{padding:5px 14px;border:1px solid var(--hilo);border-radius:16px;color:var(--ink);font:600 .88rem/1.4 var(--sans)}
+
 /* Diagramas */
 .l{fill:none;stroke:var(--c);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
 .g{stroke:var(--ink2);stroke-width:1.8}
@@ -115,12 +121,17 @@ html:not(.js) .tema{display:none}
 
 footer{margin-top:60px;padding:36px 0 56px;border-top:1px solid var(--line);color:var(--ink2);font-size:.95rem}
 footer p{max-width:66ch}
+/* Si la última tarjeta queda sola en su fila, ocupa todo el ancho */
+@media (min-width:701px){
+  .fila>.curso:last-child:nth-child(odd){grid-column:1/-1;flex-direction:row}
+  .fila>.curso:last-child:nth-child(odd)>*{flex:1 1 50%;min-width:0}
+}
 @media (max-width:900px){
   .wrap{padding:0 20px}.tema{right:20px}
   .hero{padding-top:88px}
   .tapa{grid-template-columns:1fr 250px;gap:32px;margin-bottom:28px}
   .grupo{grid-template-columns:1fr}
-  .indice h2{padding:18px 20px}.rot{padding:20px 20px 4px}.grupo ul{border-left:0;padding:8px 8px 12px}.grupo li a{padding:12px}
+  .indice h2{padding:18px 20px}.rot{padding:20px 20px 4px}.grupo ul{border-left:0;padding:8px 8px 12px}.grupo .pend{border-left:0;padding:8px 20px 20px}.grupo li a{padding:12px}
   .fila{gap:20px}.txt{padding:24px 22px 26px}
 }
 @media (max-width:700px){
@@ -137,7 +148,7 @@ footer p{max-width:66ch}
 <header class="hero"><div class="wrap">
   <div class="tapa"><div>
   <h1>Guías de Psicología Udelar</h1>
-  <p class="baj">Guías de estudio con diagramas que se arman a medida que leés: las materias de la facultad, ordenadas por semestre, y otras hechas por gusto.</p>
+  <p class="baj">Guías de estudio con diagramas que se arman a medida que leés: las materias de la facultad, ordenadas por semestre, y otras de formación complementaria.</p>
   <p class="aviso"><strong>Este no es material oficial.</strong> Lo hizo un estudiante por su cuenta, sin relación con la Udelar ni con los equipos docentes, y ningún docente lo revisó. Puede tener errores. No reemplaza la lectura de los textos ni las clases: ante cualquier duda, valen la bibliografía y tus docentes.</p>
   </div>
   <figure class="cuadro"><img src="img/senecio.jpg" width="800" height="872" alt="Pintura de Paul Klee: una cara redonda armada con planos geométricos de color naranja, rosa, amarillo y blanco, con ojos rojos">
@@ -145,15 +156,7 @@ footer p{max-width:66ch}
   </div>
   <nav class="indice" aria-labelledby="indice-t">
     <h2 id="indice-t">Índice</h2>
-    <!-- GRUPO: uno por semestre, el más nuevo arriba. "Por gusto" queda siempre último -->
-    <section class="grupo">
-      <div class="rot"><h3>5.º semestre</h3><p>Facultad</p><a href="#semestre-5">Ver qué trae cada una</a></div>
-      <ul>
-        <li><a class="k-cl2" href="https://pasquinell.github.io/clinica2-teorias-y-tecnicas-de-las-intervenciones/"><span><b>Clínica II</b><small>Teorías y técnicas de las intervenciones</small></span></a></li>
-        <li><a class="k-psico" href="https://pasquinell.github.io/psicopatologia-clinica-de-adultos/"><span><b>Psicopatología clínica de adultos</b><small>Las ocho unidades: Ey y DSM-5</small></span></a></li>
-        <li><a class="k-infa" href="https://pasquinell.github.io/psicopatologia-clinica-de-infancia-y-adolescencia/"><span><b>Psicopatología clínica de infancia y adolescencia</b><small>Del diagnóstico a la clínica adolescente</small></span></a></li>
-      </ul>
-    </section>
+    <!-- GRUPO: uno por semestre, del más inicial al más avanzado. "Formación complementaria" queda siempre última -->
     <section class="grupo">
       <div class="rot"><h3>4.º semestre</h3><p>Facultad</p><a href="#semestre-4">Ver qué trae cada una</a></div>
       <ul>
@@ -164,7 +167,19 @@ footer p{max-width:66ch}
       </ul>
     </section>
     <section class="grupo">
-      <div class="rot"><h3>Por gusto</h3><p>Fuera de la carrera</p><a href="#por-gusto">Ver qué trae cada una</a></div>
+      <div class="rot"><h3>5.º semestre</h3><p>Facultad</p><a href="#semestre-5">Ver qué trae cada una</a></div>
+      <ul>
+        <li><a class="k-cl2" href="https://pasquinell.github.io/clinica2-teorias-y-tecnicas-de-las-intervenciones/"><span><b>Clínica II</b><small>Teorías y técnicas de las intervenciones</small></span></a></li>
+        <li><a class="k-psico" href="https://pasquinell.github.io/psicopatologia-clinica-de-adultos/"><span><b>Psicopatología clínica de adultos</b><small>Las ocho unidades: Ey y DSM-5</small></span></a></li>
+        <li><a class="k-infa" href="https://pasquinell.github.io/psicopatologia-clinica-de-infancia-y-adolescencia/"><span><b>Psicopatología clínica de infancia y adolescencia</b><small>Del diagnóstico a la clínica adolescente</small></span></a></li>
+      </ul>
+    </section>
+    <section class="grupo">
+      <div class="rot"><h3>6.º semestre</h3><p>Facultad</p></div>
+      <p class="pend"><span class="cartel">Pendiente</span></p>
+    </section>
+    <section class="grupo">
+      <div class="rot"><h3>Formación complementaria</h3><p>Fuera de la carrera</p><a href="#formacion-complementaria">Ver qué trae cada una</a></div>
       <ul>
         <li><a class="k-guia" href="https://pasquinell.github.io/guia-completa-psicoterapias/"><span><b>Las psicoterapias</b><small>36 teorías, una por una</small></span></a></li>
         <li><a class="k-tcc" href="https://pasquinell.github.io/tcc_terapia/"><span><b>Aprender a cambiar</b><small>Historia y práctica de la TCC</small></span></a></li>
@@ -178,66 +193,7 @@ footer p{max-width:66ch}
   <h2>Facultad</h2>
   <p>Materias de la Facultad de Psicología de la Udelar. Cada guía sigue el programa y la bibliografía del curso, y trae preguntas para practicar.</p>
 
-  <!-- SEMESTRE: para sumar otro, copiar este <div class="semestre"> y ponerlo ARRIBA (el más nuevo primero) -->
-  <div class="semestre" id="semestre-5">
-    <h3>5.º semestre</h3>
-    <div class="fila">
-    <article class="curso k-cl2" id="clinica2">
-      <div class="fig"><svg class="ver" viewBox="0 0 360 250" role="img" aria-label="Esquema del encuentro clínico en un servicio de salud: consultante y psicólogo se vinculan dentro de una institución que hace de mediadora">
-        <path class="l g draw" pathLength="1" d="M24 216H336"/>
-        <path class="l draw" style="--i:1" pathLength="1" d="M52 216V152A128 118 0 0 1 308 152V216"/>
-        <g class="l"><circle class="draw" style="--i:4" pathLength="1" cx="122" cy="142" r="24"/><circle class="draw" style="--i:5" pathLength="1" cx="238" cy="142" r="24"/></g>
-        <path class="l draw" style="--i:7" pathLength="1" d="M156 142H204M164 134L156 142L164 150M196 134L204 142L196 150"/>
-        <g class="t"><text class="pop" style="--i:3" x="180" y="78">institución</text><text class="pop" style="--i:5" x="122" y="192">consultante</text><text class="pop" style="--i:6" x="238" y="192">psicólogo</text></g>
-      </svg></div>
-      <div class="txt">
-        <h4>Clínica II: Teorías y técnicas de las intervenciones</h4>
-        <p class="sub">Del primer pedido de ayuda a la devolución</p>
-        <p class="que">Cómo se trabaja en un servicio de salud: modalidades de intervención, análisis de la situación, devolución y cierre. Un mismo caso ficticio recorre tres módulos.</p>
-        <ul><li>Cuatro módulos y un taller de viñetas</li><li>Diálogos de entrevista y errores comunes</li><li>Preguntas de práctica y glosario</li></ul>
-        <a class="ir" href="https://pasquinell.github.io/clinica2-teorias-y-tecnicas-de-las-intervenciones/" aria-label="Abrir la guía de Clínica II">Abrir la guía</a>
-      </div>
-    </article>
-
-    <article class="curso k-psico" id="psicopatologia">
-      <div class="fig"><svg class="ver" viewBox="0 0 360 250" role="img" aria-label="Esquema del razonamiento diagnóstico: signos sueltos que se agrupan en un síndrome y llevan a una hipótesis">
-        <path class="l g draw" pathLength="1" d="M24 216H336"/>
-        <g class="f"><circle class="pop" style="--i:1" cx="42" cy="92" r="5"/><circle class="pop" style="--i:2" cx="78" cy="70" r="5"/><circle class="pop" style="--i:2" cx="66" cy="122" r="5"/><circle class="pop" style="--i:3" cx="36" cy="152" r="5"/><circle class="pop" style="--i:3" cx="88" cy="158" r="5"/></g>
-        <path class="l draw" style="--i:4" pathLength="1" d="M102 118H126M119 111L126 118L119 125"/>
-        <circle class="l draw" style="--i:5" pathLength="1" cx="180" cy="118" r="42"/>
-        <g class="f"><circle class="pop" style="--i:6" cx="164" cy="104" r="5"/><circle class="pop" style="--i:6" cx="192" cy="98" r="5"/><circle class="pop" style="--i:7" cx="180" cy="120" r="5"/><circle class="pop" style="--i:7" cx="162" cy="136" r="5"/><circle class="pop" style="--i:7" cx="200" cy="134" r="5"/></g>
-        <path class="l draw" style="--i:8" pathLength="1" d="M234 118H258M251 111L258 118L251 125"/>
-        <path class="l draw" style="--i:9" pathLength="1" d="M272 78H328V158H272ZM284 98H316M284 118H316M284 138H304"/>
-        <g class="t"><text class="pop" style="--i:3" x="62" y="196">signos</text><text class="pop" style="--i:7" x="180" y="196">síndrome</text><text class="pop" style="--i:10" x="300" y="196">hipótesis</text></g>
-      </svg></div>
-      <div class="txt">
-        <h4>Psicopatología clínica de adultos</h4>
-        <p class="sub">De los signos a una hipótesis fundada</p>
-        <p class="que">Las ocho unidades del programa 2026, con Henri Ey y el DSM-5 como referencias, sin mezclar una clasificación con la otra.</p>
-        <ul><li>Diagramas paso a paso y casos ficticios</li><li>Taller de diagnóstico diferencial y simulacro de parcial</li><li>Preguntas con respuesta modelo y glosario</li></ul>
-        <a class="ir" href="https://pasquinell.github.io/psicopatologia-clinica-de-adultos/" aria-label="Abrir la guía de Psicopatología clínica de adultos">Abrir la guía</a>
-      </div>
-    </article>
-
-    <article class="curso k-infa" id="infancia-adolescencia">
-      <div class="fig"><svg class="ver" viewBox="0 0 360 250" role="img" aria-label="Esquema del crecimiento: tres círculos cada vez más grandes, de la primera infancia a la adolescencia, bajo un arco que los sostiene">
-        <path class="l g draw" pathLength="1" d="M24 196H336"/>
-        <g class="l"><circle class="draw" style="--i:1" pathLength="1" cx="72" cy="176" r="18"/><circle class="draw" style="--i:3" pathLength="1" cx="168" cy="166" r="28"/><circle class="draw" style="--i:5" pathLength="1" cx="280" cy="156" r="38"/></g>
-        <path class="l draw" style="--i:7" pathLength="1" d="M34 150C70 60 262 36 330 108"/>
-        <g class="f"><circle class="pop" style="--i:2" cx="72" cy="176" r="5"/><circle class="pop" style="--i:4" cx="160" cy="162" r="5"/><circle class="pop" style="--i:4" cx="176" cy="172" r="5"/><circle class="pop" style="--i:6" cx="266" cy="146" r="5"/><circle class="pop" style="--i:6" cx="294" cy="150" r="5"/><circle class="pop" style="--i:6" cx="280" cy="172" r="5"/></g>
-        <g class="t"><text class="pop" style="--i:8" x="180" y="52">otros que sostienen</text><text class="pop" style="--i:2" x="72" y="222">bebé</text><text class="pop" style="--i:4" x="168" y="222">niñez</text><text class="pop" style="--i:6" x="280" y="222">adolescencia</text></g>
-      </svg></div>
-      <div class="txt">
-        <h4>Psicopatología clínica de infancia y adolescencia</h4>
-        <p class="sub">De una conducta que preocupa a una hipótesis</p>
-        <p class="que">Los trece módulos del programa 2026: cómo se constituye el psiquismo, los cuadros de la infancia, las violencias y la adolescencia.</p>
-        <ul><li>Diagramas paso a paso y casos ficticios</li><li>Taller de viñetas y simulacro de parcial y examen</li><li>Preguntas con respuesta modelo y glosario</li></ul>
-        <a class="ir" href="https://pasquinell.github.io/psicopatologia-clinica-de-infancia-y-adolescencia/" aria-label="Abrir la guía de Psicopatología clínica de infancia y adolescencia">Abrir la guía</a>
-      </div>
-    </article>
-    </div>
-  </div>
-
+  <!-- SEMESTRE: para sumar otro, copiar este <div class="semestre"> y ponerlo DESPUÉS del último (del más inicial al más avanzado) -->
   <div class="semestre" id="semestre-4">
     <h3>4.º semestre</h3>
     <div class="fila">
@@ -308,11 +264,75 @@ footer p{max-width:66ch}
     </article>
     </div>
   </div>
+
+  <div class="semestre" id="semestre-5">
+    <h3>5.º semestre</h3>
+    <div class="fila">
+    <article class="curso k-cl2" id="clinica2">
+      <div class="fig"><svg class="ver" viewBox="0 0 360 250" role="img" aria-label="Esquema del encuentro clínico en un servicio de salud: consultante y psicólogo se vinculan dentro de una institución que hace de mediadora">
+        <path class="l g draw" pathLength="1" d="M24 216H336"/>
+        <path class="l draw" style="--i:1" pathLength="1" d="M52 216V152A128 118 0 0 1 308 152V216"/>
+        <g class="l"><circle class="draw" style="--i:4" pathLength="1" cx="122" cy="142" r="24"/><circle class="draw" style="--i:5" pathLength="1" cx="238" cy="142" r="24"/></g>
+        <path class="l draw" style="--i:7" pathLength="1" d="M156 142H204M164 134L156 142L164 150M196 134L204 142L196 150"/>
+        <g class="t"><text class="pop" style="--i:3" x="180" y="78">institución</text><text class="pop" style="--i:5" x="122" y="192">consultante</text><text class="pop" style="--i:6" x="238" y="192">psicólogo</text></g>
+      </svg></div>
+      <div class="txt">
+        <h4>Clínica II: Teorías y técnicas de las intervenciones</h4>
+        <p class="sub">Del primer pedido de ayuda a la devolución</p>
+        <p class="que">Cómo se trabaja en un servicio de salud: modalidades de intervención, análisis de la situación, devolución y cierre. Un mismo caso ficticio recorre tres módulos.</p>
+        <ul><li>Cuatro módulos y un taller de viñetas</li><li>Diálogos de entrevista y errores comunes</li><li>Preguntas de práctica y glosario</li></ul>
+        <a class="ir" href="https://pasquinell.github.io/clinica2-teorias-y-tecnicas-de-las-intervenciones/" aria-label="Abrir la guía de Clínica II">Abrir la guía</a>
+      </div>
+    </article>
+
+    <article class="curso k-psico" id="psicopatologia">
+      <div class="fig"><svg class="ver" viewBox="0 0 360 250" role="img" aria-label="Esquema del razonamiento diagnóstico: signos sueltos que se agrupan en un síndrome y llevan a una hipótesis">
+        <path class="l g draw" pathLength="1" d="M24 216H336"/>
+        <g class="f"><circle class="pop" style="--i:1" cx="42" cy="92" r="5"/><circle class="pop" style="--i:2" cx="78" cy="70" r="5"/><circle class="pop" style="--i:2" cx="66" cy="122" r="5"/><circle class="pop" style="--i:3" cx="36" cy="152" r="5"/><circle class="pop" style="--i:3" cx="88" cy="158" r="5"/></g>
+        <path class="l draw" style="--i:4" pathLength="1" d="M102 118H126M119 111L126 118L119 125"/>
+        <circle class="l draw" style="--i:5" pathLength="1" cx="180" cy="118" r="42"/>
+        <g class="f"><circle class="pop" style="--i:6" cx="164" cy="104" r="5"/><circle class="pop" style="--i:6" cx="192" cy="98" r="5"/><circle class="pop" style="--i:7" cx="180" cy="120" r="5"/><circle class="pop" style="--i:7" cx="162" cy="136" r="5"/><circle class="pop" style="--i:7" cx="200" cy="134" r="5"/></g>
+        <path class="l draw" style="--i:8" pathLength="1" d="M234 118H258M251 111L258 118L251 125"/>
+        <path class="l draw" style="--i:9" pathLength="1" d="M272 78H328V158H272ZM284 98H316M284 118H316M284 138H304"/>
+        <g class="t"><text class="pop" style="--i:3" x="62" y="196">signos</text><text class="pop" style="--i:7" x="180" y="196">síndrome</text><text class="pop" style="--i:10" x="300" y="196">hipótesis</text></g>
+      </svg></div>
+      <div class="txt">
+        <h4>Psicopatología clínica de adultos</h4>
+        <p class="sub">De los signos a una hipótesis fundada</p>
+        <p class="que">Las ocho unidades del programa 2026, con Henri Ey y el DSM-5 como referencias, sin mezclar una clasificación con la otra.</p>
+        <ul><li>Diagramas paso a paso y casos ficticios</li><li>Taller de diagnóstico diferencial y simulacro de parcial</li><li>Preguntas con respuesta modelo y glosario</li></ul>
+        <a class="ir" href="https://pasquinell.github.io/psicopatologia-clinica-de-adultos/" aria-label="Abrir la guía de Psicopatología clínica de adultos">Abrir la guía</a>
+      </div>
+    </article>
+
+    <article class="curso k-infa" id="infancia-adolescencia">
+      <div class="fig"><svg class="ver" viewBox="0 0 360 250" role="img" aria-label="Esquema del crecimiento: tres círculos cada vez más grandes, de la primera infancia a la adolescencia, bajo un arco que los sostiene">
+        <path class="l g draw" pathLength="1" d="M24 196H336"/>
+        <g class="l"><circle class="draw" style="--i:1" pathLength="1" cx="72" cy="176" r="18"/><circle class="draw" style="--i:3" pathLength="1" cx="168" cy="166" r="28"/><circle class="draw" style="--i:5" pathLength="1" cx="280" cy="156" r="38"/></g>
+        <path class="l draw" style="--i:7" pathLength="1" d="M34 150C70 60 262 36 330 108"/>
+        <g class="f"><circle class="pop" style="--i:2" cx="72" cy="176" r="5"/><circle class="pop" style="--i:4" cx="160" cy="162" r="5"/><circle class="pop" style="--i:4" cx="176" cy="172" r="5"/><circle class="pop" style="--i:6" cx="266" cy="146" r="5"/><circle class="pop" style="--i:6" cx="294" cy="150" r="5"/><circle class="pop" style="--i:6" cx="280" cy="172" r="5"/></g>
+        <g class="t"><text class="pop" style="--i:8" x="180" y="52">otros que sostienen</text><text class="pop" style="--i:2" x="72" y="222">bebé</text><text class="pop" style="--i:4" x="168" y="222">niñez</text><text class="pop" style="--i:6" x="280" y="222">adolescencia</text></g>
+      </svg></div>
+      <div class="txt">
+        <h4>Psicopatología clínica de infancia y adolescencia</h4>
+        <p class="sub">De una conducta que preocupa a una hipótesis</p>
+        <p class="que">Los trece módulos del programa 2026: cómo se constituye el psiquismo, los cuadros de la infancia, las violencias y la adolescencia.</p>
+        <ul><li>Diagramas paso a paso y casos ficticios</li><li>Taller de viñetas y simulacro de parcial y examen</li><li>Preguntas con respuesta modelo y glosario</li></ul>
+        <a class="ir" href="https://pasquinell.github.io/psicopatologia-clinica-de-infancia-y-adolescencia/" aria-label="Abrir la guía de Psicopatología clínica de infancia y adolescencia">Abrir la guía</a>
+      </div>
+    </article>
+    </div>
+  </div>
+
+  <div class="semestre" id="semestre-6">
+    <h3>6.º semestre</h3>
+    <p class="pend caja"><span class="cartel">Pendiente</span> Las guías de este semestre todavía no están publicadas.</p>
+  </div>
 </section>
 
-<section class="bloque" id="por-gusto">
-  <h2>Por gusto</h2>
-  <p>No son de ninguna materia. Conviene empezar por el panorama de las psicoterapias y después entrar en la TCC.</p>
+<section class="bloque" id="formacion-complementaria">
+  <h2>Formación complementaria</h2>
+  <p>Guías que no son de ninguna materia. Conviene empezar por el panorama de las psicoterapias y después entrar en la TCC.</p>
 
   <div class="fila">
   <article class="curso k-guia" id="psicoterapias">
