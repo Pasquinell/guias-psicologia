@@ -9,6 +9,7 @@ Este repo es el índice de las guías de estudio interactivas de psicología. Ca
 **Facultad de Psicología (Udelar), 5.º semestre**
 
 - [Clínica II: Teorías y técnicas de las intervenciones](https://pasquinell.github.io/clinica2-teorias-y-tecnicas-de-las-intervenciones/) · repo [`clinica2-teorias-y-tecnicas-de-las-intervenciones`](https://github.com/Pasquinell/clinica2-teorias-y-tecnicas-de-las-intervenciones)
+- [Psicopatología clínica de adultos](https://pasquinell.github.io/psicopatologia-clinica-de-adultos/) · repo [`psicopatologia-clinica-de-adultos`](https://github.com/Pasquinell/psicopatologia-clinica-de-adultos)
 
 **Facultad de Psicología (Udelar), 4.º semestre**
 
