@@ -25,6 +25,7 @@ Every new site must be added here. It is not finished until it is.
 
 | Repo | Group |
 |---|---|
+| `clinica2-teorias-y-tecnicas-de-las-intervenciones` | 5th semester |
 | `clinica1_fund_PsA` | 4th semester |
 | `herramientas-clinicas` | 4th semester |
 | `psico-y-salud` | 4th semester |

@@ -6,6 +6,10 @@ Este repo es el índice de las guías de estudio interactivas de psicología. Ca
 
 ## Guías indexadas
 
+**Facultad de Psicología (Udelar), 5.º semestre**
+
+- [Clínica II: Teorías y técnicas de las intervenciones](https://pasquinell.github.io/clinica2-teorias-y-tecnicas-de-las-intervenciones/) · repo [`clinica2-teorias-y-tecnicas-de-las-intervenciones`](https://github.com/Pasquinell/clinica2-teorias-y-tecnicas-de-las-intervenciones)
+
 **Facultad de Psicología (Udelar), 4.º semestre**
 
 - [Clínica I: Fundamentos psicoanalíticos](https://pasquinell.github.io/clinica1_fund_PsA/) · repo [`clinica1_fund_PsA`](https://github.com/Pasquinell/clinica1_fund_PsA)

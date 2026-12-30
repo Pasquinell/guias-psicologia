@@ -77,6 +77,7 @@ html:not(.js) .tema{display:none}
 .semestre>h3{margin:44px 0 0;font-size:1.5rem}
 
 /* --cl/--cd: color de cada sitio en claro y oscuro. --fl/--fd: fondo del diagrama, en tonos de Senecio */
+.k-cl2{--cl:#5e3a6e;--cd:#c79be0;--fl:#e6d2d6;--fd:#3f2a36}
 .k-freud{--cl:#8e2f2a;--cd:#e8968e;--fl:#ecccc2;--fd:#4a2a25}
 .k-herr{--cl:#2155a6;--cd:#8db4f2;--fl:#efcfb5;--fd:#4b3222}
 .k-salud{--cl:#2e6650;--cd:#7fc9a9;--fl:#e8dcc2;--fd:#3a3122}
@@ -144,6 +145,12 @@ footer p{max-width:66ch}
     <h2 id="indice-t">Índice</h2>
     <!-- GRUPO: uno por semestre, el más nuevo arriba. "Por gusto" queda siempre último -->
     <section class="grupo">
+      <div class="rot"><h3>5.º semestre</h3><p>Facultad</p><a href="#semestre-5">Ver qué trae</a></div>
+      <ul>
+        <li><a class="k-cl2" href="https://pasquinell.github.io/clinica2-teorias-y-tecnicas-de-las-intervenciones/"><span><b>Clínica II</b><small>Teorías y técnicas de las intervenciones</small></span></a></li>
+      </ul>
+    </section>
+    <section class="grupo">
       <div class="rot"><h3>4.º semestre</h3><p>Facultad</p><a href="#semestre-4">Ver qué trae cada una</a></div>
       <ul>
         <li><a class="k-freud" href="https://pasquinell.github.io/clinica1_fund_PsA/"><span><b>Clínica I</b><small>Fundamentos psicoanalíticos: Freud</small></span></a></li>
@@ -168,6 +175,28 @@ footer p{max-width:66ch}
   <p>Materias de la Facultad de Psicología de la Udelar. Cada guía sigue el programa y la bibliografía del curso, y trae preguntas para practicar.</p>
 
   <!-- SEMESTRE: para sumar otro, copiar este <div class="semestre"> y ponerlo ARRIBA (el más nuevo primero) -->
+  <div class="semestre" id="semestre-5">
+    <h3>5.º semestre</h3>
+    <div class="fila">
+    <article class="curso k-cl2" id="clinica2">
+      <div class="fig"><svg class="ver" viewBox="0 0 360 250" role="img" aria-label="Esquema del encuentro clínico en un servicio de salud: consultante y psicólogo se vinculan dentro de una institución que hace de mediadora">
+        <path class="l g draw" pathLength="1" d="M24 216H336"/>
+        <path class="l draw" style="--i:1" pathLength="1" d="M52 216V152A128 118 0 0 1 308 152V216"/>
+        <g class="l"><circle class="draw" style="--i:4" pathLength="1" cx="122" cy="142" r="24"/><circle class="draw" style="--i:5" pathLength="1" cx="238" cy="142" r="24"/></g>
+        <path class="l draw" style="--i:7" pathLength="1" d="M156 142H204M164 134L156 142L164 150M196 134L204 142L196 150"/>
+        <g class="t"><text class="pop" style="--i:3" x="180" y="78">institución</text><text class="pop" style="--i:5" x="122" y="192">consultante</text><text class="pop" style="--i:6" x="238" y="192">psicólogo</text></g>
+      </svg></div>
+      <div class="txt">
+        <h4>Clínica II: Teorías y técnicas de las intervenciones</h4>
+        <p class="sub">Del primer pedido de ayuda a la devolución</p>
+        <p class="que">Cómo se trabaja en un servicio de salud: modalidades de intervención, análisis de la situación, devolución y cierre. Un mismo caso ficticio recorre tres módulos.</p>
+        <ul><li>Cuatro módulos y un taller de viñetas</li><li>Diálogos de entrevista y errores comunes</li><li>Preguntas de práctica y glosario</li></ul>
+        <a class="ir" href="https://pasquinell.github.io/clinica2-teorias-y-tecnicas-de-las-intervenciones/" aria-label="Abrir la guía de Clínica II">Abrir la guía</a>
+      </div>
+    </article>
+    </div>
+  </div>
+
   <div class="semestre" id="semestre-4">
     <h3>4.º semestre</h3>
     <div class="fila">
